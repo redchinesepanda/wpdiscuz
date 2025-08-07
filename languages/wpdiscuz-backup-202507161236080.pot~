@@ -1,0 +1,3984 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: wpDiscuz\n"
+"POT-Creation-Date: 2025-07-16 12:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: class.WpdiscuzCore.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"Language: "
+
+#: forms/wpdFormAttr/Field/Field.php:64
+msgid " (Submit Button)"
+msgstr ""
+
+#: options/html-dashboard.php:64
+msgid ""
+" In wpDiscuz 7 the real-time commenting becomes more live and attractive. "
+"It's based on REST API and doesn't overload your server. A specific sticky "
+"comment icon on your web pages, called &laquo;Bubble&raquo; keeps article "
+"readers and commenters up to date. It can display new comments as pop-up "
+"notification or as number in an orange circle."
+msgstr ""
+
+#: options/html-addons.php:33
+msgid " Thank you!<br/> Sincerely yours,<br/> gVectors Team&nbsp;"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:59
+msgid "\"Bulk management via email\" description"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"#1 WordPress Comment Plugin. Innovative, modern and feature-rich comment "
+"system to supercharge your website comment section."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:820 options/class.WpdiscuzAddons.php:830
+#, php-format
+msgid "%s addon was deactivated, because your license isn't valid."
+msgstr ""
+
+#: utils/layouts/pagination.php:24
+msgid "&laquo;"
+msgstr ""
+
+#: utils/layouts/pagination.php:30
+msgid "&lsaquo;"
+msgstr ""
+
+#: utils/layouts/pagination.php:57
+msgid "&raquo;"
+msgstr ""
+
+#: utils/layouts/pagination.php:51
+msgid "&rsaquo;"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:72
+msgid "[Load more] Button"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:79
+msgid "[Load rest of all comments] Button"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:210
+msgid ""
+"A full-fledged tool-kit for advertising in comment section of your website. "
+"Separate banner and ad managment."
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:596
+msgid "A user have been mentioned"
+msgstr ""
+
+#: options/html-dashboard.php:249
+msgid "Active Users and Guests"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:19
+msgid "Activity"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:536
+msgid "Add Comment Form"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:249 forms/wpdFormAttr/Row.php:78
+msgid "Add Field"
+msgstr ""
+
+#: options/html-options.php:638
+msgid "Add Inline Commenting forms in article!"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:128
+msgid "Add New"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:129
+msgid "Add New Form"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/Field.php:100
+msgid "Add To Form"
+msgstr ""
+
+#: options/html-options.php:29 options/class.WpdiscuzAddons.php:37
+#: options/class.WpdiscuzAddons.php:38
+msgid "Addons"
+msgstr ""
+
+#: options/html-options.php:776 options/html-options.php:876
+msgid "Addons Settings"
+msgstr ""
+
+#: options/html-addons.php:25
+msgid "Addons Support Forum"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:102
+msgid ""
+"Adds Giphy [GIF] button and opens popup where you can search for gifs and "
+"insert them in comment content."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:156
+msgid ""
+"Adds Invisible reCAPTCHA on all comment forms. Stops spam and bot comments "
+"with reCAPTCHA version 3"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:93
+msgid ""
+"Adds Tenor [GIF] button and opens popup where you can search for gifs and "
+"insert them in comment content."
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:72
+msgid "Admin"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:66
+msgid ""
+"Ads a real-time user notification system and web push notifications in your "
+"website."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:386
+msgid "Ads Manager"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:398 options/addons/al/title.php:8
+msgid "Advanced Likers"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:80
+#: forms/wpdFormAttr/Field/DateField.php:78
+#: forms/wpdFormAttr/Field/CheckboxField.php:77
+#: forms/wpdFormAttr/Field/TextField.php:78
+#: forms/wpdFormAttr/Field/UrlField.php:78
+#: forms/wpdFormAttr/Field/SelectField.php:79
+#: forms/wpdFormAttr/Field/NumberField.php:94
+#: forms/wpdFormAttr/Field/RadioField.php:79
+#: forms/wpdFormAttr/Field/ColorField.php:78
+#: forms/wpdFormAttr/Field/TextAreaField.php:66
+msgid "Advanced Options"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:441
+msgid ""
+"Advanced spam protection with wpDiscuz Google reCAPTCHA addon. This addon "
+"adds No-CAPTCHA reCAPTCHA on all comment forms. Stops spam and bot comments."
+msgstr ""
+
+#: options/options-layouts/html-rating.php:66
+msgid "After Content"
+msgstr ""
+
+msgid "ago"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:86
+msgid "Ago text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-social-login.php:38
+msgid "Agree"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:237
+msgid ""
+"AJAX powered front-end comment search. It starts searching while you type "
+"search words. "
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:12
+msgid "Alert message before deleting attached file"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:57
+msgid ""
+"All 16 addons in one bundle. Save 90% and get Unlimited Site License with "
+"one year premium support."
+msgstr ""
+
+#: options/html-dashboard.php:161
+msgid "All Comments"
+msgstr ""
+
+#: options/html-dashboard.php:216
+msgid "All comments"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:138
+msgid ""
+"All in one powerful yet simple admin toolkit to moderate comments on front-"
+"end."
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:913
+msgid "All Media Items"
+msgstr ""
+
+#: options/html-options.php:390
+msgid ""
+"All old versions of addons are not compatible with wpDiscuz 7, because of "
+"new comment layouts and template functions. In order to avoid errors "
+"wpDiscuz deactivates those during the update process."
+msgstr ""
+
+#: options/html-options.php:442
+msgid ""
+"All problems displayed above have fixing tips in the same boxes. If, for "
+"some reason you can't solve those problems, we're ready to help you and fix "
+"those as soon as possible. Please open a support topic at gVectors support "
+"forum or contact as via support@gvectors.com email address. Our support team "
+"works from 6am till 6pm in GMT+0 timezone. Please be patient when you open a "
+"new support topic or when contacting us via email. We'll get back to you "
+"within 3-12 hours."
+msgstr ""
+
+#: options/html-dashboard.php:236
+msgid "All Time"
+msgstr ""
+
+#: options/html-addons.php:30
+msgid ""
+"All wpDiscuz addons are being developed by wpDiscuz developers at gVectors "
+"Team. These addons help us to keep top level development of the free "
+"wpDiscuz plugin. All essential and even dozens of extra-cool features are "
+"already available for free in the core wpDiscuz plugin. There are not any "
+"limits, any pro and paid versions of wpDiscuz. We have another dozens of "
+"awesome features in our to-do list which will be added for free in the "
+"future releases."
+msgstr ""
+
+#: options/html-options.php:385
+msgid "All wpDiscuz Addons are Deactivated!"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:192
+msgid ""
+"Allows to create private comment threads. Rich management options in "
+"dashboard by user roles."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:84
+msgid ""
+"Allows to discuss with your voice in the comment section. Adds a microphone "
+"button to the comment form."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:120
+msgid ""
+"Allows to embed lots of video, social network, audio and photo content "
+"providers URLs in comment content."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:219
+msgid ""
+"Allows to mention comments and users in comment text using #comment-id and "
+"@username tags."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DateField.php:20
+#: forms/wpdFormAttr/Field/CheckboxField.php:18
+#: forms/wpdFormAttr/Field/TextField.php:20
+#: forms/wpdFormAttr/Field/UrlField.php:20
+#: forms/wpdFormAttr/Field/SelectField.php:20
+#: forms/wpdFormAttr/Field/NumberField.php:20
+#: forms/wpdFormAttr/Field/RadioField.php:20
+#: forms/wpdFormAttr/Field/ColorField.php:20
+#: forms/wpdFormAttr/Field/TextAreaField.php:20
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:25
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:25
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:24
+msgid "Also used for field placeholder"
+msgstr ""
+
+#: options/options-layouts/html-inline.php:75
+msgid "Animate (blink and wiggle)"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:129
+msgid "Anonymous commenter name"
+msgstr ""
+
+#: options/options-layouts/html-social.php:431
+msgid "API Token"
+msgstr ""
+
+#: options/options-layouts/html-social.php:613
+#: options/options-layouts/html-social.php:1108
+#: options/options-layouts/html-social.php:1238
+#: options/options-layouts/html-social.php:1303
+msgid "App ID"
+msgstr ""
+
+#: options/options-layouts/html-social.php:630
+msgid "App Secret"
+msgstr ""
+
+#: options/options-layouts/html-social.php:211
+#: options/options-layouts/html-social.php:876
+#: options/options-layouts/html-social.php:1027
+msgid "Application ID"
+msgstr ""
+
+#: options/options-layouts/html-social.php:1044
+msgid "Application Key"
+msgstr ""
+
+#: options/options-layouts/html-social.php:228
+#: options/options-layouts/html-social.php:1061
+msgid "Application Secret"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:527
+msgid "Approved"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:272
+msgid "Are you sure you want to cancel this follow?"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:264
+msgid "Are you sure you want to cancel this subscription?"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:256
+msgid "Are you sure you want to delete this comment?"
+msgstr ""
+
+#: options/html-dashboard.php:51
+msgid "Article Inline Feedback"
+msgstr ""
+
+#: options/options-layouts/html-inline.php:12
+msgid ""
+"Article Inline Feedback feature is an interactive article reading option "
+"with author's questions and readers feedback (comments). Now article authors "
+"can add some questions for readers on certain part of article content and "
+"ask for feedback while visitors read it."
+msgstr ""
+
+#: forms/wpDiscuzForm.php:446
+msgid "Article Rating"
+msgstr ""
+
+#: options/html-options.php:656
+msgid "Article Rating vs Comment Rating"
+msgstr ""
+
+#: options/html-dashboard.php:45 options/html-dashboard.php:130
+msgid "Article Rating vs Rating Field"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:50
+msgid "Ask for Feedback"
+msgstr ""
+
+#: options/html-options.php:639
+msgid "Ask questions to readers and discuss directly on article content!"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:53
+msgid "Attach an image to this comment"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:770
+msgid "Attached Images"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:933
+msgid "Attached To Comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:74
+msgid "Author"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:35
+msgid "Auto"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:109
+#: options/phrases-layouts/phrases-user-settings.php:124
+#: options/phrases-layouts/phrases-user-settings.php:137
+#: options/phrases-layouts/phrases-user-settings.php:152
+#: options/phrases-layouts/phrases-user-settings.php:165
+#: options/phrases-layouts/phrases-user-settings.php:180
+#: options/phrases-layouts/phrases-follow.php:91
+#: options/phrases-layouts/phrases-follow.php:105
+#: options/phrases-layouts/phrases-follow.php:121
+#: options/phrases-layouts/phrases-follow.php:134
+#: options/phrases-layouts/phrases-email.php:24
+#: options/phrases-layouts/phrases-email.php:37
+#: options/phrases-layouts/phrases-email.php:58
+#: options/phrases-layouts/phrases-email.php:72
+#: options/phrases-layouts/phrases-email.php:93
+#: options/phrases-layouts/phrases-email.php:107
+#: options/phrases-layouts/phrases-email.php:126
+#: options/phrases-layouts/phrases-email.php:138
+#: options/phrases-layouts/phrases-email.php:154
+#: options/phrases-layouts/phrases-email.php:170
+#: options/phrases-layouts/phrases-email.php:221
+#: options/options-layouts/html-subscription.php:279
+#: options/options-layouts/html-subscription.php:303
+#: options/options-layouts/html-subscription.php:341
+#: options/options-layouts/html-subscription.php:365
+#: options/options-layouts/html-subscription.php:403
+#: options/options-layouts/html-subscription.php:427
+#: options/options-layouts/html-subscription.php:465
+#: options/options-layouts/html-subscription.php:488
+#: options/options-layouts/html-subscription.php:535
+#: options/options-layouts/html-subscription.php:557
+#: options/options-layouts/html-subscription.php:604
+#: options/options-layouts/html-subscription.php:626
+#: options/options-layouts/html-subscription.php:674
+#: options/options-layouts/html-subscription.php:697
+#: options/options-layouts/html-subscription.php:731
+#: options/options-layouts/html-subscription.php:755
+msgid "Available shortcodes"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:59
+msgid "Avatar Settings"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:95
+msgid "Awaiting for approval"
+msgstr ""
+
+#: options/html-options.php:818
+msgid "Back"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:187
+msgid "Background Color"
+msgstr ""
+
+#: options/tools-layouts/tool-options.php:20
+msgid "Backup Options"
+msgstr ""
+
+#: options/tools-layouts/tool-phrases.php:21
+msgid "Backup Phrases"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:12
+msgid "Be the first to comment"
+msgstr ""
+
+msgctxt "Напишите самый первый комментарий!"
+msgid "Be the First to Comment!"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:54
+msgid "Before Comment Form"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:60
+msgid "Before Content"
+msgstr ""
+
+#: options/html-dashboard.php:131
+msgid ""
+"Before, you had to create a Rating field in comment form to allow users rate "
+"article while they post a comment, there was no way to rate without "
+"commenting. Now you can allow users rate your articles without leavening a "
+"comment. wpDiscuz 7 has a built-in Post Rating system which is not based on "
+"comment form custom fields. You can see that on top of comment section like "
+"the left one on the screenshot below:"
+msgstr ""
+
+#: options/html-options.php:679
+msgid ""
+"Before, you had to create a Rating field in comment form to allow users rate "
+"article while they post a comment, there was no way to rate without "
+"commenting. Now you can allow users rate your articles without leaving a "
+"comment. wpDiscuz 7 has a built-in Article Rating system which is not based "
+"on comment form custom fields and appears on top of comment section, under "
+"the article content."
+msgstr ""
+
+#: assets/block/block.json:1
+msgctxt "block description"
+msgid "Example block scaffolded with Create Block tool."
+msgstr ""
+
+#: assets/block/block.json:1
+msgctxt "block title"
+msgid "Comments – wpDiscuz"
+msgstr ""
+
+#: options/options-layouts/html-form.php:134
+msgid "Blockquote"
+msgstr ""
+
+#: options/options-layouts/html-form.php:104
+msgid "Bold"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:148
+#: options/options-layouts/html-moderation.php:160
+msgid "Both"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:147
+msgid ""
+"Brings an ocean of emotions to your comments. It comes with an awesome smile "
+"package."
+msgstr ""
+
+#: options/html-options.php:560
+msgid "Bubble Live Update"
+msgstr ""
+
+#: options/html-dashboard.php:13
+msgid "Built to Engage"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:50
+#: options/phrases-layouts/phrases-user-settings.php:100
+msgid "Bulk management via email"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Submit.php:24
+msgid "Button Text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:83
+msgid "Cancel all comment subscriptions"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:115
+msgid "Cancel comment editing button text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:83
+msgid "Cancel following link text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:250
+msgid "Cancel this follow"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:242
+msgid "Cancel this subscription"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:59
+msgid "Change the attached image"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:29
+#: forms/wpdFormAttr/Field/CookiesConsent.php:32
+msgid "Checkbox Label"
+msgstr ""
+
+#: options/html-options.php:481
+msgid "Choose Your Comments Layout"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:92
+msgid "Clear cookies with my personal data"
+msgstr ""
+
+#: options/options-layouts/html-social.php:363
+#: options/options-layouts/html-social.php:546
+#: options/options-layouts/html-social.php:699
+msgid "Client ID"
+msgstr ""
+
+#: options/options-layouts/html-social.php:380
+#: options/options-layouts/html-social.php:564
+#: options/options-layouts/html-social.php:716
+msgid "Client Secret"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:498
+msgid "Clone"
+msgstr ""
+
+#: options/html-dashboard.php:35
+#: options/phrases-layouts/phrases-comment.php:168
+msgid "Close"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:161
+msgid "Close button title"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:179
+msgid "Closed comment icon title"
+msgstr ""
+
+#: options/options-layouts/html-form.php:139
+msgid "Code Block"
+msgstr ""
+
+#: options/options-layouts/html-form.php:32
+msgid "collapsed"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:172
+msgid "COMMENT"
+msgstr ""
+
+#: options/html-phrases.php:23 forms/wpDiscuzForm.php:438
+#: options/options-layouts/html-moderation.php:165
+msgid "Comment"
+msgstr ""
+
+msgid "comment amount"
+msgid_plural "comments amount"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/options-layouts/html-general.php:217
+msgid "Comment and User Cache"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:168
+msgid "Comment approved message"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:153
+msgid "Comment approved subject"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:64
+#: options/options-layouts/html-thread_styles.php:109
+msgid "Comment Area Background"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:996 options/addons/cai/title.php:8
+msgid "Comment Author"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:216
+msgid "Comment Author Label Colors"
+msgstr ""
+
+#: options/html-options.php:534 options/html-options.php:545
+msgid "Comment Bubble"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:195
+msgid "Comment Bubble Colors"
+msgstr ""
+
+#: options/html-options.php:540
+msgid ""
+"Comment Bubble is a sticky comment icon on your web pages. It keeps article "
+"readers and commenters up to date. It displays new comments as pop-up "
+"information or as a number in an orange circle."
+msgstr ""
+
+#: options/html-options.php:577
+msgid "Comment Bubble Location"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:18
+msgid "Comment Field Join"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:12
+msgid "Comment Field Start"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:78
+#: options/options-layouts/html-thread_styles.php:123
+msgid "Comment Fields Background"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:85
+#: options/options-layouts/html-thread_styles.php:130
+msgid "Comment Fields Border"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:99
+#: options/options-layouts/html-thread_styles.php:144
+msgid "Comment Fields Placeholder"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:92
+#: options/options-layouts/html-thread_styles.php:137
+msgid "Comment Fields Text"
+msgstr ""
+
+#: forms/wpdFormAttr/html/admin-form-fields-list.php:7
+msgid "Comment Form Fields"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:534
+msgid ""
+"Comment Form is not detected, please navigate to form manager page to create "
+"it. "
+msgstr ""
+
+#: options/options-layouts/html-form.php:12
+msgid "Comment Form Manager"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:12
+#: options/options-layouts/html-thread_layouts.php:47
+msgid "Comment Form Manager &raquo;"
+msgstr ""
+
+#: options/html-dashboard.php:86
+msgid "Comment Layout #1"
+msgstr ""
+
+#: options/html-dashboard.php:96
+msgid "Comment Layout #2"
+msgstr ""
+
+#: options/html-dashboard.php:106
+msgid "Comment Layout #3"
+msgstr ""
+
+#: options/html-dashboard.php:43 options/html-dashboard.php:77
+msgid "Comment Layouts"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:114
+msgid "Comment Link"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:214
+msgid "Comment Rating Colors"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:123
+msgid "Comment read more link text"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:174
+msgid ""
+"Comment reporting tools. Auto-moderates comments based on number of flags "
+"and dislikes."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:416
+msgid "Comment Search"
+msgstr ""
+
+#: options/html-dashboard.php:213
+msgid "Comment Statistic"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:521
+msgid "Comment status email templates"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:7
+msgid "Comment Template Phrases"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:71
+#: options/options-layouts/html-thread_styles.php:116
+msgid "Comment Text"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:22
+msgid "Comment Thread Layout #1"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:32
+msgid "Comment Thread Layout #2"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:42
+msgid "Comment Thread Layout #3"
+msgstr ""
+
+#: options/html-dashboard.php:177
+msgid "Comment Threads"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:410
+msgid "Comment Translate"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:136
+msgid "Comment Voting Buttons"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:80
+msgid "Commented \"right now\" text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:81
+msgid "Commenting is closed"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:439 utils/class.WpdiscuzHelperAjax.php:1000
+msgid "Comments"
+msgstr ""
+
+#: options/html-options.php:504
+msgid "Comments Layout #1"
+msgstr ""
+
+#: options/html-options.php:514
+msgid "Comments Layout #2"
+msgstr ""
+
+#: options/html-options.php:524
+msgid "Comments Layout #3"
+msgstr ""
+
+#: options/html-options.php:462
+msgid "Comments Style"
+msgstr ""
+
+#: options/html-options.php:456
+msgid "Comments Style & Layout"
+msgstr ""
+
+#: utils/WpdiscuzElementorIntegration.php:14
+msgid "Comments – wpDiscuz"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:76
+msgid "Confirm following link text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:198
+msgid "Confirm your subscription"
+msgstr ""
+
+#: options/phrases-layouts/phrases-social-login.php:11
+msgid "Connect with"
+msgstr ""
+
+#: options/options-layouts/html-social.php:297
+msgid "Consumer Key (API Key)"
+msgstr ""
+
+#: options/options-layouts/html-social.php:314
+msgid "Consumer Secret (API Secret)"
+msgstr ""
+
+#: options/html-options.php:584 options/html-options.php:603
+#: options/options-layouts/html-live.php:79
+msgid "Content Left"
+msgstr ""
+
+#: options/html-dashboard.php:344
+msgid "Contribute"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:35
+msgid "Copied to clipboard!"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:127
+msgid ""
+"Could you please describe which features of the plugin slows down your "
+"website?"
+msgstr ""
+
+#: options/html-dashboard.php:279
+msgid "Credits"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:37
+msgid "CurlPost"
+msgstr ""
+
+#: options/options-layouts/html-general.php:150
+msgid "Current Wordpress date/time format"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:374
+msgid "Custom Comment Forms"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:344
+msgid "Custom CSS"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:280
+#: forms/wpdFormAttr/html/admin-form-fields-list.php:19
+msgid "Custom Fields"
+msgstr ""
+
+#: options/html-options.php:357
+msgid "Custom wpDiscuz template files are detected!"
+msgstr ""
+
+#: options/html-options.php:471
+#: options/options-layouts/html-thread_styles.php:43
+#: options/options-layouts/html-recaptcha.php:154
+msgid "Dark"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:103
+msgid "Dark Style"
+msgstr ""
+
+#: options/tools-layouts/tool-database.php:9
+msgid "Database Operations"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:280
+msgid "Date"
+msgstr ""
+
+#: options/html-phrases.php:24
+msgid "Date/Time"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:7
+msgid "Date/Time Phrases"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:33
+msgid "Day"
+msgstr ""
+
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/options-layouts/html-general.php:249
+msgid "days"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:39
+msgid "Days (Plural Form)"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:39
+msgid "Default"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:63
+#: options/options-layouts/html-thread_styles.php:70
+#: options/options-layouts/html-thread_styles.php:77
+#: options/options-layouts/html-thread_styles.php:84
+#: options/options-layouts/html-thread_styles.php:91
+#: options/options-layouts/html-thread_styles.php:98
+#: options/options-layouts/html-thread_styles.php:108
+#: options/options-layouts/html-thread_styles.php:115
+#: options/options-layouts/html-thread_styles.php:122
+#: options/options-layouts/html-thread_styles.php:129
+#: options/options-layouts/html-thread_styles.php:136
+#: options/options-layouts/html-thread_styles.php:143
+msgid "default"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:403
+msgid "Default Form"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:58
+msgid "Default Style"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:247 utils/class.WpdiscuzHelperUpload.php:710
+#: forms/wpdFormAttr/Row.php:29 forms/wpdFormAttr/Field/Field.php:76
+msgid "Delete"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:123
+msgid "Delete all comments email text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:179
+msgid "Delete all follows email text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:74
+#: options/phrases-layouts/phrases-user-settings.php:108
+msgid "Delete all my comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:164
+msgid "Delete all my follows"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:136
+msgid "Delete all my subscriptions"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:151
+msgid "Delete all subscriptions email text"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:235
+msgid "Delete this comment"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:32
+#: forms/wpdFormAttr/Field/DateField.php:23
+#: forms/wpdFormAttr/Field/CheckboxField.php:21
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:21
+#: forms/wpdFormAttr/Field/TextField.php:23
+#: forms/wpdFormAttr/Field/UrlField.php:23
+#: forms/wpdFormAttr/Field/CookiesConsent.php:24
+#: forms/wpdFormAttr/Field/SelectField.php:23
+#: forms/wpdFormAttr/Field/NumberField.php:23
+#: forms/wpdFormAttr/Field/RadioField.php:23
+#: forms/wpdFormAttr/Field/ColorField.php:23
+#: forms/wpdFormAttr/Field/TextAreaField.php:23
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:28
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:28
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:27
+msgid "Description"
+msgstr ""
+
+#: options/html-options.php:554 options/html-options.php:571
+#: options/html-options.php:671 options/options-layouts/html-live.php:37
+#: options/options-layouts/html-live.php:59
+#: options/options-layouts/html-live.php:113
+#: options/options-layouts/html-live.php:142
+#: options/options-layouts/html-live.php:205
+#: options/options-layouts/html-inline.php:67
+#: options/options-layouts/html-moderation.php:143
+msgid "Disable"
+msgstr ""
+
+#: options/options-layouts/html-form.php:161
+msgid "Disable formatting toolbar"
+msgstr ""
+
+#: options/phrases-layouts/phrases-social-login.php:33
+msgid "Disagree"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:193
+msgid "Dismiss and never show again"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:50
+msgid "Display [View Comments] button"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:50
+msgid "Display [View Comments] button to load comments manually"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:66
+#: forms/wpdFormAttr/Field/DateField.php:64
+#: forms/wpdFormAttr/Field/CheckboxField.php:63
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:55
+#: forms/wpdFormAttr/Field/TextField.php:64
+#: forms/wpdFormAttr/Field/HTMLField.php:34
+#: forms/wpdFormAttr/Field/UrlField.php:64
+#: forms/wpdFormAttr/Field/SelectField.php:65
+#: forms/wpdFormAttr/Field/NumberField.php:80
+#: forms/wpdFormAttr/Field/RadioField.php:65
+#: forms/wpdFormAttr/Field/ColorField.php:64
+#: forms/wpdFormAttr/Field/TextAreaField.php:52
+msgid "Display for Guests"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:73
+#: forms/wpdFormAttr/Field/DateField.php:71
+#: forms/wpdFormAttr/Field/CheckboxField.php:70
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:62
+#: forms/wpdFormAttr/Field/TextField.php:71
+#: forms/wpdFormAttr/Field/HTMLField.php:41
+#: forms/wpdFormAttr/Field/UrlField.php:71
+#: forms/wpdFormAttr/Field/SelectField.php:72
+#: forms/wpdFormAttr/Field/NumberField.php:87
+#: forms/wpdFormAttr/Field/RadioField.php:72
+#: forms/wpdFormAttr/Field/ColorField.php:71
+#: forms/wpdFormAttr/Field/TextAreaField.php:59
+msgid "Display for Registered Users"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:59
+#: forms/wpdFormAttr/Field/DateField.php:57
+#: forms/wpdFormAttr/Field/CheckboxField.php:56
+#: forms/wpdFormAttr/Field/TextField.php:57
+#: forms/wpdFormAttr/Field/UrlField.php:57
+#: forms/wpdFormAttr/Field/SelectField.php:58
+#: forms/wpdFormAttr/Field/NumberField.php:73
+#: forms/wpdFormAttr/Field/RadioField.php:58
+#: forms/wpdFormAttr/Field/ColorField.php:57
+#: forms/wpdFormAttr/Field/TextAreaField.php:45
+msgid "Display on comment"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DateField.php:50
+#: forms/wpdFormAttr/Field/CheckboxField.php:49
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:48
+#: forms/wpdFormAttr/Field/TextField.php:50
+#: forms/wpdFormAttr/Field/HTMLField.php:27
+#: forms/wpdFormAttr/Field/UrlField.php:50
+#: forms/wpdFormAttr/Field/SelectField.php:51
+#: forms/wpdFormAttr/Field/NumberField.php:66
+#: forms/wpdFormAttr/Field/RadioField.php:51
+#: forms/wpdFormAttr/Field/ColorField.php:50
+#: forms/wpdFormAttr/Field/TextAreaField.php:38
+msgid "Display on reply form"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:72
+msgid "Display ratings on non-singular pages"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:31
+msgid "Do not allow"
+msgstr ""
+
+#: options/options-layouts/html-general.php:125
+msgid "Do not redirect"
+msgstr ""
+
+#: options/html-dashboard.php:285 options/html-options.php:25
+msgid "Documentation"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:69
+msgid "Don't show again if the agreement is accepted once"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:250 options/phrases-layouts/phrases-comment.php:21
+#: forms/wpdFormAttr/Field/Field.php:73
+msgid "Edit"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:130
+msgid "Edit Form"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:76
+msgid "Editor"
+msgstr ""
+
+#: options/html-phrases.php:25 forms/wpDiscuzForm.php:470
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:90
+msgid "Email"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:45
+msgid "Email Field"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:42
+#: utils/deactivation-reason-modal.php:70
+#: utils/deactivation-reason-modal.php:93
+#: utils/deactivation-reason-modal.php:116
+#: utils/deactivation-reason-modal.php:139
+#: utils/deactivation-reason-modal.php:162
+#: utils/deactivation-reason-modal.php:185
+msgid "email for feedback"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperEmail.php:112
+msgid "Email sent successfully."
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:17
+msgid "Email Template Phrases"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:380
+msgid "Emoticons"
+msgstr ""
+
+#: options/html-options.php:551 options/html-options.php:567
+#: options/html-options.php:667 options/options-layouts/html-live.php:34
+#: options/options-layouts/html-live.php:56
+#: options/options-layouts/html-live.php:108
+#: options/options-layouts/html-live.php:137
+#: options/options-layouts/html-live.php:200
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:48
+msgid "Enable"
+msgstr ""
+
+#: options/html-options.php:660
+msgid "Enable Article Rating"
+msgstr ""
+
+#: options/options-layouts/html-login.php:92
+msgid "Enable button"
+msgstr ""
+
+#: options/options-layouts/html-form.php:163
+msgid "Enable formatting toolbar"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:227
+msgid "Error : Can't send email."
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:12
+msgid "Error message for empty field"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:19
+msgid "Error message for invalid email field"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:26
+msgid "Error message for invalid website url field"
+msgstr ""
+
+#: options/html-phrases.php:30
+msgid "Errors"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:826
+msgid "Every 3 hours"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:172
+msgid "Example en"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:165
+#: options/options-layouts/html-thread_styles.php:173
+#: options/options-layouts/html-thread_styles.php:194
+#: options/options-layouts/html-thread_styles.php:202
+#: options/options-layouts/html-rating.php:92
+#: options/options-layouts/html-rating.php:99
+#: options/options-layouts/html-rating.php:106
+#: options/options-layouts/html-labels.php:65
+msgid "Example: #00FF00"
+msgstr ""
+
+#: options/options-layouts/html-form.php:35
+msgid "expanded"
+msgstr ""
+
+#: options/tools-layouts/tool-options.php:8
+msgid "Export / Import options"
+msgstr ""
+
+#: options/tools-layouts/tool-phrases.php:8
+msgid "Export / Import phrases"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:111
+msgid ""
+"Extended comment attachment system. Allows to upload images, videos, audios "
+"and other file types."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:165
+msgid ""
+"Extended information about comment author with Profile, Activity, Votes and "
+"Subscriptions Tabs on pop-up window."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:65
+msgid "Feedback on post content"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:42
+#: forms/wpdFormAttr/Field/DateField.php:33
+#: forms/wpdFormAttr/Field/TextField.php:33
+#: forms/wpdFormAttr/Field/UrlField.php:33
+#: forms/wpdFormAttr/Field/NumberField.php:49
+#: forms/wpdFormAttr/Field/ColorField.php:33
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:38
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:38
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:37
+msgid "Field icon"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:52
+#: forms/wpdFormAttr/Field/DateField.php:43
+#: forms/wpdFormAttr/Field/CheckboxField.php:42
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:41
+#: forms/wpdFormAttr/Field/TextField.php:43
+#: forms/wpdFormAttr/Field/UrlField.php:43
+#: forms/wpdFormAttr/Field/SelectField.php:44
+#: forms/wpdFormAttr/Field/NumberField.php:59
+#: forms/wpdFormAttr/Field/RadioField.php:44
+#: forms/wpdFormAttr/Field/ColorField.php:43
+#: forms/wpdFormAttr/Field/TextAreaField.php:31
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:48
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:47
+msgid "Field is required"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:179
+#: forms/wpdFormAttr/Field/DateField.php:164
+#: forms/wpdFormAttr/Field/CheckboxField.php:197
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:134
+#: forms/wpdFormAttr/Field/TextField.php:158
+#: forms/wpdFormAttr/Field/UrlField.php:165
+#: forms/wpdFormAttr/Field/SelectField.php:164
+#: forms/wpdFormAttr/Field/NumberField.php:179
+#: forms/wpdFormAttr/Field/RadioField.php:175
+#: forms/wpdFormAttr/Field/ColorField.php:163
+#: forms/wpdFormAttr/Field/TextAreaField.php:138
+msgid "field is required!"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:37
+#: forms/wpdFormAttr/Field/DateField.php:28
+#: forms/wpdFormAttr/Field/CheckboxField.php:26
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:26
+#: forms/wpdFormAttr/Field/TextField.php:28
+#: forms/wpdFormAttr/Field/UrlField.php:28
+#: forms/wpdFormAttr/Field/CookiesConsent.php:29
+#: forms/wpdFormAttr/Field/SelectField.php:28
+#: forms/wpdFormAttr/Field/NumberField.php:28
+#: forms/wpdFormAttr/Field/NumberField.php:36
+#: forms/wpdFormAttr/Field/NumberField.php:44
+#: forms/wpdFormAttr/Field/RadioField.php:28
+#: forms/wpdFormAttr/Field/ColorField.php:28
+#: forms/wpdFormAttr/Field/TextAreaField.php:28
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:33
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:33
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:32
+msgid ""
+"Field specific short description or some rule related to inserted "
+"information."
+msgstr ""
+
+#: forms/wpDiscuzForm.php:245
+msgid "Field Types"
+msgstr ""
+
+#: options/options-layouts/html-content.php:127
+msgid "File Attachment Settings"
+msgstr ""
+
+#: options/html-options.php:727
+msgid "Find an option..."
+msgstr ""
+
+#: options/html-options.php:696
+msgid "Finish Installation"
+msgstr ""
+
+#: options/html-options.php:696
+msgid "Finish Update"
+msgstr ""
+
+#: options/html-dashboard.php:52
+msgid ""
+"First time in blog commenting experience we introduce, the Inline Feedback "
+"feature. This is an interactive article reading option with questions and "
+"feedback. Now article authors can add some questions for readers on certain "
+"part of article content and ask for feedback while visitors read it."
+msgstr ""
+
+#: options/tools-layouts/tool-database.php:21
+#: options/tools-layouts/tool-database.php:22
+msgid "Fix Tables"
+msgstr ""
+
+#: options/html-options.php:366 options/html-options.php:394
+#: options/html-options.php:421
+msgid "Fix the problem: "
+msgstr ""
+
+#: options/html-phrases.php:27
+msgid "Follow"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:666
+msgid "Follow confirmation"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:104
+msgid "Follow confirmation email content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:90
+msgid "Follow confirmation email subject"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:133
+msgid "Follow email content"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:660
+msgid "Follow email templates"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:237
+msgid "Follow has been canceled successfully"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:229
+msgid "Follow has been confirmed successfully"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:11
+msgid "Follow this user"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:7
+msgid "Follow Users Phrases"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:936
+#: utils/class.WpdiscuzHelperAjax.php:1015
+msgid "Followers"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:940
+#: utils/class.WpdiscuzHelperAjax.php:1010
+msgid "Following"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:723
+msgid "Following comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:120
+msgid "Following email subject"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:34
+msgid "Follows"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:49
+#: forms/wpdFormAttr/Field/DateField.php:40
+#: forms/wpdFormAttr/Field/TextField.php:40
+#: forms/wpdFormAttr/Field/UrlField.php:40
+#: forms/wpdFormAttr/Field/NumberField.php:56
+#: forms/wpdFormAttr/Field/ColorField.php:40
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:45
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:45
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:44
+msgid "Font-awesome icon library."
+msgstr ""
+
+#: options/html-phrases.php:22 forms/wpDiscuzForm.php:127
+msgid "Form"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:123
+msgid "Form subscription button"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:7
+msgid "Form Template Phrases"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:126 forms/wpDiscuzForm.php:178
+msgid "Forms"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:428
+msgid "Front-end Moderation"
+msgstr ""
+
+#: options/addons/fem/title.php:8
+msgid "Frontend Moderation"
+msgstr ""
+
+#: options/html-phrases.php:21 options/options-layouts/html-recaptcha.php:24
+msgid "General"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:7
+msgid "General Phrases"
+msgstr ""
+
+#: options/html-dashboard.php:338
+msgid ""
+"Get all wpDiscuz premium addons with unlimited site license and save 90% with"
+msgstr ""
+
+#: options/html-dashboard.php:290
+msgid "Getting Started"
+msgstr ""
+
+#: options/options-layouts/html-social.php:974
+msgid "Getting started with"
+msgstr ""
+
+#: options/options-layouts/html-form.php:167
+msgid ""
+"Go to \"Comment Content and Media\" admin page to manage image attachment "
+"settings"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:337
+msgid "Go to the addon page"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:440
+msgid "Google ReCaptcha"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/Field.php:66
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: options/html-options.php:644
+msgid ""
+"Great News! Now you can add questions for readers on certain part of article "
+"content and ask for feedback while visitors read it."
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:78
+msgid "Guest"
+msgstr ""
+
+#: options/html-dashboard.php:202
+msgid "Guest Commenters"
+msgstr ""
+
+#. Author of the plugin
+msgid "gVectors Team"
+msgstr ""
+
+#: options/options-layouts/html-content.php:291
+msgid "Height (px)"
+msgstr ""
+
+#: options/html-dashboard.php:347
+msgid "Help to Translate wpDiscuz"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:12
+msgid ""
+"Here you can find all necessary options to control comment threads loading, "
+"displaying and sorting functions. Using \"Comment List Loading Type\", "
+"\"Comments Pagination Type\" and \"Display only parent comments\" options, "
+"you can get the highest page loading speed.  Also you can manage comment "
+"thread filtering buttons."
+msgstr ""
+
+#: options/tools-layouts/tool-options.php:29
+msgid ""
+"Here you can import and restore wpDiscuz options. You just need to choose "
+"backup file and click import options."
+msgstr ""
+
+#: options/tools-layouts/tool-phrases.php:30
+msgid ""
+"Here you can import and restore wpDiscuz phrases. You just need to choose "
+"backup file and click import phrases."
+msgstr ""
+
+#: options/tools-layouts/tool-images.php:64
+msgid ""
+"Here you can import comments' images from <strong><i>Comment Images "
+"Reloaded</i></strong> plugin to wpDiscuz."
+msgstr ""
+
+#: options/tools-layouts/tool-images.php:82
+msgid ""
+"Here you can import comments' images from <strong><i>DCO Comment "
+"Attachment</i></strong> plugin to wpDiscuz."
+msgstr ""
+
+#: options/tools-layouts/tool-subscriptions.php:38
+msgid ""
+"Here you can import subscriptions from <strong><i>Lightweight Subscribe To "
+"Comments</i></strong> plugin to wpDiscuz."
+msgstr ""
+
+#: options/tools-layouts/tool-subscriptions.php:21
+msgid ""
+"Here you can import subscriptions from <strong><i>Subscribe To Comments "
+"Reloaded</i></strong> plugin to wpDiscuz."
+msgstr ""
+
+#: options/options-layouts/html-content.php:12
+#, php-format
+msgid ""
+"Here you can manage comment content related options, such as comment text "
+"length, comment content breaking, comment image attachment... By default "
+"wpDiscuz allows to attach one image with comment. For an advanced media "
+"uploading and file attachment options we recommend %s addon."
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:12
+msgid ""
+"Here you can manage comment layout components. You can display/hide certain "
+"button or information on comment threads, as well as commenters' avatars and "
+"comment voting options."
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:12
+msgid ""
+"Here you can manage comment thread styles, custom colors and add custom CSS. "
+"By default wpDiscuz comes with &laquo;Light&raquo; style. If your theme "
+"style is dark, we recommend choose the &laquo;Dark&raquo; option for "
+"comments too. In case you want to totally customize comment style or create "
+"it from scratch, we recommend choose the &laquo;Off&raquo; option to stop "
+"loading wpDiscuz core CSS. In this case only basic CSS code will be loaded "
+"allowing you add your custom style easier."
+msgstr ""
+
+#: options/options-layouts/html-login.php:12
+#, php-format
+msgid ""
+"Here you can manage commenters authorization and data control related "
+"settings. wpDiscuz is focused on user engagement and community building "
+"ideas, therefore it's integrated with community builder plugins like wpForo "
+"Forum, BuddyPress, etc... With these plugins comment authors are linked to "
+"their profile pages. In case you want to display commenters profile and "
+"activity information directly on comment list, please be sure to check out "
+"the %s addon."
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:55
+msgid "Hide Replies"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:32
+msgid "Hottest comment thread"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:44
+#: options/options-layouts/html-moderation.php:37
+msgid "Hour"
+msgstr ""
+
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/options-layouts/html-moderation.php:39
+#: options/options-layouts/html-moderation.php:41
+msgid "Hours"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:50
+msgid "Hours (Plural Form)"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/HTMLField.php:21
+msgid "HTML Code"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://gvectors.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://wpdiscuz.com/"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:35
+#: utils/deactivation-reason-modal.php:63
+#: utils/deactivation-reason-modal.php:86
+#: utils/deactivation-reason-modal.php:109
+#: utils/deactivation-reason-modal.php:132
+#: utils/deactivation-reason-modal.php:155
+#: utils/deactivation-reason-modal.php:178
+msgid "I agree to receive email"
+msgstr ""
+
+#: options/html-options.php:440
+msgid "I can't resolve the problems!"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:55
+msgid "I couldn't understand how to make it work"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:101
+msgid "I didn't like plugin design"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:147
+msgid "I found a better plugin"
+msgstr ""
+
+#: options/html-options.php:446
+msgid "I want to downgrade to previous 5.x version!"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:22
+msgid "I'll reactivate it later"
+msgstr ""
+
+#: options/options-layouts/html-social.php:791
+#: options/options-layouts/html-social.php:941
+#: options/options-layouts/html-thread_display.php:275
+msgid "ID"
+msgstr ""
+
+#: options/html-dashboard.php:71
+msgid ""
+"If there is no new comments while visitor read the article, in most cases "
+"they don't even think about leaving some comment. The Bubble helps here too, "
+"it calls article readers to join to the discussion displaying them invite "
+"message. This message attracting readers attention and allows them fast and "
+"easy jump to comment area. Once page is loaded and visitor has read some "
+"content, it reminds about comments and calls to leave a reply."
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:13
+#, php-format
+msgid ""
+"If you want to use the latest Version 3 - Invisible Google reCAPTCHA with "
+"comment form, please checkout %s addon. This will make your commenters life "
+"easier, letting them pass through with ease."
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:32
+#: utils/deactivation-reason-modal.php:60
+#: utils/deactivation-reason-modal.php:83
+#: utils/deactivation-reason-modal.php:106
+#: utils/deactivation-reason-modal.php:129
+#: utils/deactivation-reason-modal.php:152
+#: utils/deactivation-reason-modal.php:175
+msgid ""
+"If you want us to contact you please click on \"I agree to receive email\" "
+"checkbox, then fill out your email. We'll try to do our best to help you "
+"with problems."
+msgstr ""
+
+#: options/options-layouts/html-general.php:105
+msgid "Ignore non-https content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:191
+msgid "Ignore subscription"
+msgstr ""
+
+#: options/tools-layouts/tool-images.php:53
+msgid "Import Comment Images"
+msgstr ""
+
+#: options/tools-layouts/tool-images.php:70
+#: options/tools-layouts/tool-images.php:88
+msgid "Import images"
+msgstr ""
+
+#: options/tools-layouts/tool-options.php:38
+msgid "Import Options"
+msgstr ""
+
+#: options/tools-layouts/tool-phrases.php:39
+msgid "Import Phrases"
+msgstr ""
+
+#: options/tools-layouts/tool-subscriptions.php:15
+msgid "Import Subscriptions"
+msgstr ""
+
+#: options/tools-layouts/tool-subscriptions.php:26
+#: options/tools-layouts/tool-subscriptions.php:43
+msgid "Import subscriptions"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:411
+msgid ""
+"In most cases the big part of your visitors are not a native speakers of "
+"your language. Make your comments comprehensible for all visitors using "
+"wpDiscuz Comment Translation addon. It adds smart and intuitive AJAX "
+"'Translate' button with 60 language translation options. Uses free "
+"translation API."
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:42
+msgid "In response to:"
+msgstr ""
+
+#: options/options-layouts/html-live.php:12
+msgid ""
+"In wpDiscuz 7 the real-time commenting becomes more live and attractive. "
+"It's based on REST API and doesn't overload your server. A specific sticky "
+"comment icon on your web pages, called &laquo;Bubble&raquo; keeps article "
+"readers and commenters up to date. It displays new comments as pop-up "
+"information or as a number in an orange circle."
+msgstr ""
+
+#: options/html-options.php:637
+msgid "Increase Your Comments!"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:387
+msgid ""
+"Increase your income using ad banners. Comment area is the most active "
+"sections for advertising. wpDiscuz Ads Manager addon is designed to help you "
+"add banners and control ads in this section."
+msgstr ""
+
+#: options/html-options.php:361 options/html-options.php:389
+#: options/html-options.php:417
+msgid "Information: "
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:42
+msgid "Initiate AJAX loading after page"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:42
+msgid "Initiates AJAX loading once page loading is complete"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:39
+msgid "Inline Comments"
+msgstr ""
+
+#: options/html-dashboard.php:41
+msgid "Inline Feedback"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:203
+msgid "Inline Feedback Icon Colors"
+msgstr ""
+
+#: options/html-dashboard.php:169
+#: options/phrases-layouts/phrases-general.php:187
+msgid "Inline Feedbacks"
+msgstr ""
+
+#: options/html-dashboard.php:219
+msgid "Inline feedbacks"
+msgstr ""
+
+#: options/options-layouts/html-social.php:141
+#: options/options-layouts/html-social.php:247
+#: options/options-layouts/html-social.php:333
+#: options/options-layouts/html-social.php:400
+#: options/options-layouts/html-social.php:449
+#: options/options-layouts/html-social.php:515
+#: options/options-layouts/html-social.php:582
+#: options/options-layouts/html-social.php:648
+#: options/options-layouts/html-social.php:761
+#: options/options-layouts/html-social.php:826
+#: options/options-layouts/html-social.php:911
+#: options/options-layouts/html-social.php:977
+#: options/options-layouts/html-social.php:1078
+#: options/options-layouts/html-social.php:1143
+#: options/options-layouts/html-social.php:1208
+#: options/options-layouts/html-social.php:1273
+msgid "instruction &raquo;"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:255
+msgid ""
+"Integrates myCRED Badges and Ranks. Converts wpDiscuz comment votes/likes to "
+"myCRED points. "
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:75
+msgid ""
+"Integrates wpDiscuz with BuddyPress plugin. Profile Tabs, Notifications, "
+"Activities, etc..."
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:66
+msgid "Invalid Captcha Code"
+msgstr ""
+
+#: options/options-layouts/html-content.php:222
+msgid "Invert Selection"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:50
+msgid "It's not what I was looking for"
+msgstr ""
+
+#: options/html-dashboard.php:18
+msgid ""
+"It's totally improved with brand new innovative features bringing live to "
+"your website and discussions."
+msgstr ""
+
+#: options/options-layouts/html-form.php:109
+msgid "Italic"
+msgstr ""
+
+#: options/html-options.php:417
+msgid ""
+"Jetpack Comments doesn't allow wpDiscuz comment form to be loaded on your "
+"posts and pages. It overwrites wpDiscuz Comment form."
+msgstr ""
+
+#: options/html-options.php:413
+msgid "Jetpack comments is active, please deactivate!"
+msgstr ""
+
+msgid "Join the discussion"
+msgstr ""
+
+#: options/html-options.php:309
+msgid "Just 3 Steps to Complete Installation!"
+msgstr ""
+
+#: options/html-options.php:309
+msgid "Just 3 Steps to Complete Update!"
+msgstr ""
+
+#: options/html-dashboard.php:351
+msgid ""
+"Just log in to the translation platform with your WordPress.org account, and "
+"suggest translations."
+msgstr ""
+
+#: options/options-layouts/html-general.php:99
+msgid ""
+"Just replace http protocols to https (https may not be supported by content "
+"provider)"
+msgstr ""
+
+#: options/options-layouts/html-social.php:1173
+msgid "Key"
+msgstr ""
+
+#: options/options-layouts/html-labels.php:61
+msgid "label color"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:199
+msgid "Language"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:175
+msgid "Language codes"
+msgstr ""
+
+#: options/html-dashboard.php:232
+msgid "Last 6 Months"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:1020
+msgid "Last Activity"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:262
+#, php-format
+msgid "Last edited %1$s by %2$s"
+msgstr ""
+
+#: options/html-dashboard.php:230
+msgid "Last Month"
+msgstr ""
+
+#: options/html-dashboard.php:228
+msgid "Last Week"
+msgstr ""
+
+#: options/html-dashboard.php:234
+msgid "Last Year"
+msgstr ""
+
+#: options/html-options.php:488
+msgid "Layout #1"
+msgstr ""
+
+#: options/html-options.php:490
+msgid "Layout #2"
+msgstr ""
+
+#: options/html-options.php:492
+msgid "Layout #3"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:287
+msgid "Layout Components"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:93
+msgid "Lazy load comments on scrolling"
+msgstr ""
+
+#: options/html-dashboard.php:354
+msgid "Leave a Good Review"
+msgstr ""
+
+#: options/html-options.php:588 options/html-options.php:613
+#: options/options-layouts/html-live.php:83
+msgid "Left Corner"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:405
+msgid ""
+"Let your commenters help you to determine and remove spam comments. wpDiscuz "
+"Report and Flagging addon comes with comment reporting tools. Automaticaly "
+"auto-moderates comments based on number of flags and dislikes."
+msgstr ""
+
+#: options/html-options.php:469 options/options-layouts/html-recaptcha.php:153
+msgid "Light"
+msgstr ""
+
+#: options/options-layouts/html-form.php:144
+msgid "Link"
+msgstr ""
+
+#: options/html-dashboard.php:63
+msgid "Live Notification / Bubble"
+msgstr ""
+
+#: options/html-dashboard.php:42
+msgid "Live Notification, Bubble!"
+msgstr ""
+
+#: options/html-addons.php:71
+msgid "Live Preview | Buy"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:86
+msgid "Load all comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:19
+msgid "Load More Button"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:26
+msgid "Load Rest of Comments"
+msgstr ""
+
+#: options/options-layouts/html-thread_display.php:34
+msgid "Load with page"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:79
+msgid "Log out"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:62
+msgid "Logged In"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:74
+msgid "Logged in as"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:44
+msgid "Login"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:89
+msgid "Login To Vote"
+msgstr ""
+
+#: options/options-layouts/html-general.php:258
+msgid "Maintenance"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:272
+msgid "Manage Comment"
+msgstr ""
+
+#: options/html-dashboard.php:294
+msgid "Manage Comment Forms"
+msgstr ""
+
+#: options/html-dashboard.php:298
+msgid "Manage Comment Layout"
+msgstr ""
+
+#: options/html-options.php:373 options/html-options.php:428
+msgid "Mark as solved"
+msgstr ""
+
+#: options/options-layouts/html-content.php:38
+#: options/options-layouts/html-content.php:62
+#: options/options-layouts/html-form.php:209
+msgid "Max"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:176
+msgid "Max number of comments"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/NumberField.php:39
+msgid "Max Value"
+msgstr ""
+
+#: options/html-phrases.php:31
+msgid "Media"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:7
+msgid "Media Upload Phrases"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:434 options/addons/mu/title.php:8
+msgid "Media Uploader"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:80
+msgid "Member"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:220
+msgid "Mentioned email content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:213
+msgid "Mentioned email subject"
+msgstr ""
+
+#: options/addons/ucm/title.php:8
+msgid "Mentioning"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:590
+msgid "Mentioning email templates"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:26
+msgid "Message if attached more files than allowed"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:102
+msgid "Message if comment no longer possible to edit"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:110
+msgid "Message if comment text not changed"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:95
+msgid "Message if comment was not updated"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:103
+msgid "Message if commenting disabled by user role"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:87
+msgid "Message if input text length is too long"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:79
+msgid "Message if input text length is too short"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:19
+msgid "Message if one or more file types are not allowed"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:40
+msgid "Message if post size is bigger than allowed"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:47
+msgid "Message if submitting comment while uploading"
+msgstr ""
+
+#: options/phrases-layouts/phrases-media.php:33
+msgid "Message if upload file size is bigger than allowed"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:83
+#: forms/wpdFormAttr/Field/DateField.php:81
+#: forms/wpdFormAttr/Field/CheckboxField.php:80
+#: forms/wpdFormAttr/Field/TextField.php:81
+#: forms/wpdFormAttr/Field/UrlField.php:81
+#: forms/wpdFormAttr/Field/SelectField.php:82
+#: forms/wpdFormAttr/Field/NumberField.php:97
+#: forms/wpdFormAttr/Field/RadioField.php:82
+#: forms/wpdFormAttr/Field/ColorField.php:81
+#: forms/wpdFormAttr/Field/TextAreaField.php:69
+msgid "Meta Key"
+msgstr ""
+
+#: options/options-layouts/html-content.php:33
+#: options/options-layouts/html-content.php:57
+#: options/options-layouts/html-form.php:205
+msgid "Min"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/NumberField.php:31
+msgid "Min Value"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:55
+#: options/options-layouts/html-live.php:245
+msgid "Minute"
+msgstr ""
+
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/options-layouts/html-live.php:247
+#: options/options-layouts/html-live.php:249
+#: options/options-layouts/html-live.php:251
+#: options/options-layouts/html-moderation.php:33
+#: options/options-layouts/html-moderation.php:35
+msgid "Minutes"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:61
+msgid "Minutes (Plural Form)"
+msgstr ""
+
+#: options/options-layouts/html-form.php:75
+msgid "Mobile and Desktop"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:22
+msgid "Month"
+msgstr ""
+
+msgid "month"
+msgid_plural "months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/phrases-layouts/phrases-datetime.php:28
+msgid "Months (Plural Form)"
+msgstr ""
+
+#: options/addons/more/title.php:6
+msgid "More Addons..."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:423
+msgid ""
+"More Comment Widgets! Most voted comments, Active comment threads, Most "
+"commented posts, Active comment authors widgets are available in wpDiscuz "
+"Widgets Addon"
+msgstr ""
+
+#: options/html-addons.php:67
+msgid "More Info &raquo;"
+msgstr ""
+
+#: options/html-options.php:633
+msgid "More News"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:24
+msgid "Most reacted comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:93
+msgid "Most Voted"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:246
+msgid ""
+"Most voted comments, Active comment threads, Most commented posts, Active "
+"comment authors"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:248 forms/wpdFormAttr/Row.php:30
+msgid "Move"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:12
+msgid "My content and settings"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:468 forms/wpdFormAttr/Field/RatingField.php:15
+#: forms/wpdFormAttr/Field/DateField.php:15
+#: forms/wpdFormAttr/Field/CheckboxField.php:13
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:13
+#: forms/wpdFormAttr/Field/TextField.php:15
+#: forms/wpdFormAttr/Field/HTMLField.php:13
+#: forms/wpdFormAttr/Field/UrlField.php:15
+#: forms/wpdFormAttr/Field/CookiesConsent.php:17
+#: forms/wpdFormAttr/Field/SelectField.php:15
+#: forms/wpdFormAttr/Field/NumberField.php:15
+#: forms/wpdFormAttr/Field/RadioField.php:15
+#: forms/wpdFormAttr/Field/ColorField.php:15
+#: forms/wpdFormAttr/Field/TextAreaField.php:15
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:20
+#: forms/wpdFormAttr/Field/DefaultField/Email.php:20
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:19
+#: forms/wpdFormAttr/Field/DefaultField/Name.php:92
+#: forms/wpdFormAttr/Field/DefaultField/Submit.php:19
+msgid "Name"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:24
+msgid "Name For Total"
+msgstr ""
+
+msgid "new follow-up comments"
+msgstr ""
+
+msgid "new replies to my comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:71
+#: options/phrases-layouts/phrases-email.php:106
+msgid "New Reply notification content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:57
+#: options/phrases-layouts/phrases-email.php:92
+msgid "New reply notification subject"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/SelectField.php:41
+#: forms/wpdFormAttr/Field/RadioField.php:41
+msgid "New value new line"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:83
+msgid "Newest"
+msgstr ""
+
+#: options/html-options.php:696
+msgid "Next Step &raquo;"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:67
+msgid "No data found!"
+msgstr ""
+
+#: options/options-layouts/html-form.php:89
+msgid "None"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:132
+msgid "Nothing found in Trash"
+msgstr ""
+
+#: options/html-phrases.php:26
+msgid "Notification"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:7
+#: options/phrases-layouts/phrases-error.php:7
+msgid "Notification Phrases"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:154
+msgid "Notify me via email when a new reply is posted"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:55
+msgid "Notify of"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:69
+msgid "Notify on all new replies"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:61
+msgid "Notify on new comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:77
+msgid "Notify on new replies to this comment"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:34
+msgid "Off"
+msgstr ""
+
+#: options/html-options.php:401
+msgid "Ok, I understood"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:88
+msgid "Oldest"
+msgstr ""
+
+#: options/options-layouts/html-inline.php:22
+msgid ""
+"Once a question is added in article editor (backend), on article (front-end) "
+"readers will see a small comment icon next to the text part you've selected. "
+"This feature engages post readers inviting them comment and leave a feedback "
+"while reading without scrolling down and using the standard comment form."
+msgstr ""
+
+#: options/html-dashboard.php:56
+msgid ""
+"Once a question is added in article editor (backend), on article (front-end),"
+" readers will see a small comment icon next to the text part you've selected."
+" This feature engages post readers inviting them comment and leave a "
+"feedback without scrolling down and using the standard comment form. Thus "
+"they leave reply and react to post content or questions during the reading "
+"process."
+msgstr ""
+
+#: options/html-dashboard.php:68
+msgid ""
+"Once new comment is posted, Bubble shows pop-up message with the new comment "
+"excerpt as it's shown on screenshot. The small &laquo;Reply&raquo; button "
+"allows to reply that comment immediately or readers can click on the pop-up "
+"notification and jump to that comment thread below the article. Just make "
+"sure the Bubble Live Update is enabled in wpDiscuz > Settings > Live "
+"Commenting and Notifications options."
+msgstr ""
+
+#: options/options-layouts/html-form.php:82
+msgid "Only Desktop"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:173
+msgid "Open"
+msgstr ""
+
+#: options/html-options.php:748 options/html-options.php:756
+#: options/html-options.php:760
+msgid "Open Settings"
+msgstr ""
+
+#: options/options-layouts/html-inline.php:83
+msgid "Open the Feedback Form on scroll"
+msgstr ""
+
+#: options/options-layouts/html-form.php:124
+msgid "Ordered List"
+msgstr ""
+
+#: options/options-layouts/html-social.php:401
+msgid "Origin URL"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:170
+msgid "Other"
+msgstr ""
+
+#: options/html-dashboard.php:146
+msgid "Overview & Comments Statistic"
+msgstr ""
+
+#: options/options-layouts/html-social.php:808
+msgid "Password"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:148
+msgid "Per Post"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:259
+msgid "Permission Denied !!!"
+msgstr ""
+
+#: options/options-layouts/html-social.php:334
+msgid "Permitted URI redirects"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:50
+#, php-format
+msgid "Please %s to comment"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:12
+#, php-format
+msgid ""
+"Please %s with Google to obtain the Site Key and Secret Key for %s. Then "
+"insert those keys in according fields below."
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:38
+msgid "Please check your email and confirm the follow"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:219
+msgid "Please check your email."
+msgstr ""
+
+#: options/html-options.php:422
+msgid "Please disable Jetpack Comments."
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:117
+msgid "Please fill out required fields"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/CheckboxField.php:39
+msgid "Please insert one value per line"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:57
+msgid "Please leave a feedback on this"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:15
+msgid ""
+"Please let us know why you are deactivating. Choosing one of the options "
+"below you will help us make it better for you and for other users."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:245
+msgid "Please login to comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:54
+msgid "Please login to follow users"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:150
+msgid "Please provide a plugin name or URL"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:173
+msgid "Please provide more information"
+msgstr ""
+
+#: options/html-options.php:367
+msgid ""
+"Please remove wpDiscuz template files from your active theme's /wpdiscuz/ "
+"folder."
+msgstr ""
+
+#: options/html-options.php:395
+msgid ""
+"Please update wpDiscuz addons in Dashboard > Plugins admin page, then "
+"activate those back."
+msgstr ""
+
+#: options/html-dashboard.php:302
+msgid "Plugin Customization"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:12
+msgid "Plugin Usage Feedback"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:38
+msgid "Post"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:475
+#: forms/wpdFormAttr/Field/DefaultField/Submit.php:141
+msgid "Post Comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:36
+msgid "Post comment notification content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:23
+msgid "Post comment notification subject"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:198
+msgid "Post IDs"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:197
+msgid "Post Types"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:35
+msgid "Postmatic subscription label"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:188
+msgid "Primary buttons background"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:181
+msgid "Primary buttons text"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:166
+msgid "Primary Color"
+msgstr ""
+
+#: options/html-options.php:396
+msgid ""
+"Prior to the wpDiscuz 7 release, we've released new versions of all wpDiscuz "
+"addons. If you've already using the latest versions, just activate those "
+"back. If your license key is expired and you cannot update, please renew "
+"those addons at gVectors Store with 30% discount applied automatically at "
+"checkout page. Just make sure you're logged-in in the store with your "
+"customer account."
+msgstr ""
+
+#: options/html-dashboard.php:308
+msgid "Privacy and GDPR"
+msgstr ""
+
+#: options/options-layouts/html-social.php:479
+msgid "Public Key"
+msgstr ""
+
+#: options/options-layouts/html-general.php:306
+msgid "Purge comments and users caches"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:298
+msgid "Rate edit confirmation"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:107
+msgid "Rating Stars Active Color"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:93
+msgid "Rating Stars Hover Color"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:100
+msgid "Rating Stars Inactive Color"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:790
+msgid "Read More"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:16
+#: options/options-layouts/html-live.php:18
+#: options/options-layouts/html-inline.php:27
+#: options/options-layouts/html-social.php:16
+#: options/options-layouts/html-thread_display.php:16
+#: options/options-layouts/html-rating.php:16
+#: options/options-layouts/html-content.php:16
+#: options/options-layouts/html-subscription.php:16
+#: options/options-layouts/html-login.php:16
+#: options/options-layouts/html-moderation.php:16
+#: options/options-layouts/html-recaptcha.php:17
+#: options/options-layouts/html-form.php:16
+#: options/options-layouts/html-labels.php:16
+#: options/options-layouts/html-thread_layouts.php:51
+msgid "Read the documentation"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:183
+msgid ""
+"Real-time online user checking, pop-up notification of new online users and "
+"online/offline badges."
+msgstr ""
+
+#: options/tools-layouts/tool-ratings.php:11
+#: options/tools-layouts/tool-ratings.php:24
+msgid "Rebuild Ratings"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:96
+msgid "reCAPTCHA  verification failed."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:19
+msgid "reCAPTCHA Settings"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:106
+msgid "reCAPTCHA v2"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:135
+msgid "reCAPTCHA V2 Secret Key"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:117
+msgid "reCAPTCHA V2 Site Key"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:110
+msgid "reCaptcha validation fails. "
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:112
+msgid "reCaptcha validation fails. Error code: "
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:12
+msgid "reCAPTCHA Version 2"
+msgstr ""
+
+#: options/options-layouts/html-social.php:450
+#: options/options-layouts/html-social.php:516
+#: options/options-layouts/html-social.php:583
+#: options/options-layouts/html-social.php:649
+#: options/options-layouts/html-social.php:762
+#: options/options-layouts/html-social.php:827
+#: options/options-layouts/html-social.php:912
+#: options/options-layouts/html-social.php:978
+#: options/options-layouts/html-social.php:1079
+#: options/options-layouts/html-social.php:1144
+#: options/options-layouts/html-social.php:1209
+#: options/options-layouts/html-social.php:1274
+msgid "Redirect URI"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:40
+msgid "Regenerate Closed Comments"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:27
+msgid "Regenerate Comments' Data"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:63
+msgid "Regenerate Vote Data"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:87
+msgid "Regenerate Vote Metas"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:12
+msgid "register your domain"
+msgstr ""
+
+#: options/options-layouts/html-general.php:289
+msgid "Remove Social Avatars"
+msgstr ""
+
+#: options/options-layouts/html-general.php:271
+msgid "Remove vote data"
+msgstr ""
+
+#: options/options-layouts/html-general.php:93
+msgid "Replace non-https content to simple link URLs"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/RatingField.php:90
+#: forms/wpdFormAttr/Field/DateField.php:88
+#: forms/wpdFormAttr/Field/CheckboxField.php:87
+#: forms/wpdFormAttr/Field/TextField.php:88
+#: forms/wpdFormAttr/Field/UrlField.php:88
+#: forms/wpdFormAttr/Field/SelectField.php:89
+#: forms/wpdFormAttr/Field/NumberField.php:104
+#: forms/wpdFormAttr/Field/RadioField.php:89
+#: forms/wpdFormAttr/Field/ColorField.php:88
+#: forms/wpdFormAttr/Field/TextAreaField.php:76
+msgid "Replace old meta key"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:11
+#: options/options-layouts/html-moderation.php:169 themes/default/demo.php:60
+msgid "Reply"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:267
+msgid "Reply to"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:404 options/addons/raf/title.php:8
+msgid "Report and Flagging"
+msgstr ""
+
+#: options/html-options.php:846
+msgid "Reset All Options"
+msgstr ""
+
+#: options/html-phrases.php:80
+msgid "Reset Phrases"
+msgstr ""
+
+#: options/html-options.php:843
+msgid "Reset Tab Options"
+msgstr ""
+
+#: options/html-options.php:592 options/html-options.php:623
+#: options/options-layouts/html-live.php:87
+msgid "Right Corner"
+msgstr ""
+
+msgid "right now"
+msgstr ""
+
+#: options/html-options.php:850 options/html-phrases.php:82
+msgid "Save Changes"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:107
+msgid "Save edited comment button text"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:133
+msgid "Search Forms"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:67
+msgid "Second"
+msgstr ""
+
+msgid "second"
+msgid_plural "seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/options-layouts/html-live.php:243
+msgid "Seconds"
+msgstr ""
+
+#: options/options-layouts/html-live.php:163
+#: options/options-layouts/html-live.php:180
+msgid "seconds"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:73
+msgid "Seconds (Plural Form)"
+msgstr ""
+
+#: options/options-layouts/html-social.php:1125
+#: options/options-layouts/html-social.php:1190
+#: options/options-layouts/html-social.php:1255
+#: options/options-layouts/html-social.php:1320
+msgid "Secret"
+msgstr ""
+
+#: options/options-layouts/html-social.php:958
+msgid "Secret Key"
+msgstr ""
+
+#: options/options-layouts/html-social.php:496
+#: options/options-layouts/html-social.php:893
+msgid "Secure Key"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:228
+msgid ""
+"See comment likers and voters of each comment. Adds user reputation and "
+"badges based on received likes."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:42
+msgid "Select a part of text and ask readers for feedback (inline commenting)"
+msgstr ""
+
+#: options/html-options.php:645
+msgid ""
+"Select a part of text, add inline commenting form in post content using the "
+"green &laquo;Comment&raquo; button on post editor toolbar. Once it's added "
+"in article editor (backend), on article (front-end) readers will see a small "
+"comment icon next to the text part you've selected."
+msgstr ""
+
+#: options/options-layouts/html-content.php:218
+msgid "Select All"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:217
+msgid "separate count"
+msgstr ""
+
+#: options/options-layouts/html-content.php:248
+msgid "Server 'post_max_size' is "
+msgstr ""
+
+#: options/options-layouts/html-content.php:247
+msgid "Server 'upload_max_filesize' is "
+msgstr ""
+
+#: options/html-options.php:724 options/html-options.php:859
+msgid "Settings"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:16
+msgid "Share"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:26
+msgid "Share On Facebook"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:49
+msgid "Share On Odnoklassniki"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:32
+msgid "Share On Twitter"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:44
+msgid "Share On VKontakte"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:38
+msgid "Share On WhatsApp"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:44
+#: options/phrases-layouts/phrases-email.php:79
+msgid "Shortcode above will work for registered users only"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:309
+#: options/options-layouts/html-subscription.php:371
+#: options/options-layouts/html-subscription.php:433
+msgid "Shortcodes above will work for registered users only"
+msgstr ""
+
+#: options/options-layouts/html-login.php:102
+msgid "Show Activity Tab"
+msgstr ""
+
+#: options/options-layouts/html-login.php:123
+msgid "Show Follows Tab"
+msgstr ""
+
+#: options/options-layouts/html-login.php:113
+msgid "Show Subscriptions Tab"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:153
+msgid "Sitewide"
+msgstr ""
+
+#: options/html-phrases.php:28
+#: options/phrases-layouts/phrases-social-login.php:7
+msgid "Social Login"
+msgstr ""
+
+#: options/phrases-layouts/phrases-social-login.php:25
+msgid "Social login agreement  description"
+msgstr ""
+
+#: options/phrases-layouts/phrases-social-login.php:17
+msgid "Social login agreement label"
+msgstr ""
+
+#: options/html-dashboard.php:44 options/html-dashboard.php:117
+msgid "Social Login and Commenting"
+msgstr ""
+
+#: options/options-layouts/html-recaptcha.php:36
+msgid "SocketPost"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:72
+msgid "Some of field value is invalid"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:829
+#, php-format
+msgid ""
+"Something is wrong with %s addon license and files. Please activate it using "
+"its license key. If this addon has not been purchased and downloaded from "
+"the official gVectors.com website, it's probably hacked and may lead to lots "
+"of security issues."
+msgstr ""
+
+#: utils/class.WpdiscuzHelperEmail.php:110
+msgid "Something is wrong."
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:46
+msgid "Sorry, we couldn't send confirmation email"
+msgstr ""
+
+#: options/options-layouts/html-form.php:149
+msgid "Source Code"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:256
+#: options/options-layouts/html-form.php:154
+msgid "Spoiler"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:278
+msgid "Spoiler Title"
+msgstr ""
+
+#: options/tools-layouts/tool-ratings.php:23
+msgid "Start Rebuild"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:39
+#: options/tools-layouts/tool-regenerate.php:62
+#: options/tools-layouts/tool-regenerate.php:86
+msgid "Start Regenerate"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:108
+msgid "Start Sync"
+msgstr ""
+
+#: options/html-options.php:711
+msgid "Start Using wpDiscuz"
+msgstr ""
+
+#: options/html-options.php:315
+msgid "Step 1"
+msgstr ""
+
+#: options/html-options.php:323
+msgid "Step 2"
+msgstr ""
+
+#: options/html-options.php:331
+msgid "Step 3"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:142
+msgid "Stick"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:135
+msgid "Stick button title"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:153
+msgid "Sticky comment icon title"
+msgstr ""
+
+#: options/options-layouts/html-form.php:119
+msgid "Strike"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:50
+msgid "Subscribe"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:134
+msgid "Subscribe to all comments of this post"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:141
+msgid "Subscribe to all replies to my comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:107
+msgid "Subscribed on all your comments replies"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:99
+msgid "Subscribed on this comment replies"
+msgstr ""
+
+#: options/phrases-layouts/phrases-form.php:115
+msgid "Subscribed on this post"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:210
+msgid "subscribed to all follow-up comments of this post"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:201
+msgid "subscribed to my comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:192
+msgid "subscribed to this comment"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:920
+msgid "Subscribers"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:928
+msgid "Subscription - all comments"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:932
+msgid "Subscription - comment"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperAjax.php:924
+msgid "Subscription - posts"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:457
+msgid "Subscription confirmation"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:137
+msgid "Subscription confirmation email content"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:125
+msgid "Subscription confirmation email subject"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:265
+msgid "Subscription email templates"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:200
+msgid "Subscription Fault"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:56
+msgid "Subscription type: All my comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:22
+msgid "Subscription type: Post comments"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:271
+msgid "Subscription Type: Post new comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:91
+msgid "Subscription type: Single comment"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:333
+msgid "Subscription Type: Subscriber's comments"
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:395
+msgid "Subscription Type: Subscriber's specific comment"
+msgstr ""
+
+#: options/html-dashboard.php:267 utils/class.WpdiscuzHelperAjax.php:1005
+#: options/phrases-layouts/phrases-user-settings.php:27
+msgid "Subscriptions"
+msgstr ""
+
+#: options/html-options.php:27
+msgid "Support"
+msgstr ""
+
+#: options/html-dashboard.php:314
+msgid "Support & Community"
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:109
+msgid "Synchronize Commenters Data"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:129
+msgid ""
+"Syntax highlighting for comments, automatic language detection and multi-"
+"language code highlighting."
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:180
+msgid "Text Color"
+msgstr ""
+
+#: options/html-dashboard.php:15
+msgid "Thank you for installing wpDiscuz!"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:73
+msgid "Thank you for your feedback"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:199
+msgid "Thank you for your feedback!"
+msgstr ""
+
+#: options/html-options.php:707
+msgid "Thank You!"
+msgstr ""
+
+#: options/options-layouts/html-general.php:207
+msgid "Thank you!"
+msgstr ""
+
+#: options/html-dashboard.php:111
+msgid ""
+"The &laquo;Layout #1&raquo; is the simplest and cleanest layout. The &laquo;"
+"Layout #2&raquo; is designed for narrow comment sections. It displays "
+"comment content in wider area. The &laquo;Layout #3&raquo; layout is "
+"designed to accent comment thread hierarchy by colored vertical lines and "
+"indents."
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:479
+msgid "The attachment does not exist"
+msgstr ""
+
+#: options/html-options.php:541
+msgid ""
+"The Bubble is also designed to invite article readers to comment. It "
+"displays invite message allowing them fast and easy jump to comment area."
+msgstr ""
+
+#: options/html-dashboard.php:57
+msgid ""
+"The number of already left feedbacks will be displayed next to the feedback "
+"icon allowing people click and read other's feedbacks in the same place. "
+"Also, those feedbacks will be displayed with other standard comments in "
+"article comment section below."
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:78
+msgid "The plugin is great, but I need specific features"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:27
+msgid "The plugin is not working"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:124
+msgid "The plugin works very slow"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:105
+msgid "The request is invalid or malformed."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:106
+msgid ""
+"The response is no longer valid: either is too old or has been used "
+"previously."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:104
+msgid "The response parameter is invalid or malformed."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:103
+msgid "The response parameter is missing."
+msgstr ""
+
+#: options/options-layouts/html-rating.php:12
+#, php-format
+msgid ""
+"The second type, is the old, comment depended way. You should create a "
+"\"Rating\" custom field in comment form allowing people to rate while they "
+"leave a comment. If you've already configured the second type (Rating "
+"comment field) in comment form, the first type will be automatically "
+"disabled. Both types of ratings can be managed in %s"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:102
+msgid "The secret parameter is invalid or malformed."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Captcha.php:101
+msgid "The secret parameter is missing."
+msgstr ""
+
+#: options/tools-layouts/tool-images.php:59
+msgid ""
+"These tools are available only in <a href='https://gvectors."
+"com/product/wpdiscuz-media-uploader/'><strong><i>wpDiscuz Media Uploader</i>"
+"</strong></a> addon! Please install and activate it to use importer!"
+msgstr ""
+
+#: options/options-layouts/html-live.php:13
+msgid ""
+"This Bubble is also designed to invite article readers to comment. It "
+"displays invite message allowing them fast and easy jump to comment area."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:89
+msgid "This is closed comment thread"
+msgstr ""
+
+#: options/html-dashboard.php:17
+msgid "This version is mostly focused on website visitors engagement,"
+msgstr ""
+
+#: options/html-dashboard.php:185
+msgid "Thread Replies"
+msgstr ""
+
+#: options/html-options.php:448
+msgid ""
+"To downgrade wpDiscuz, you should deactivate and delete wpDiscuz 7 plugin. "
+"Then download the previous 5.3.2 version ZIP file from wpDiscuz plugin page "
+"(use dropdown menu under statistic graphics). And install the ZIP file in "
+"Dashboard > Plugins > Add Plugin admin page. The downgrading is only "
+"recommended to gain a time to do template customizations or wait for help "
+"from our support team. Once the issues are resolved, you should update to "
+"latest wpDiscuz version."
+msgstr ""
+
+#: options/options-layouts/html-social.php:975
+msgid ""
+"To get the Application ID, Key and Secret, you should create an app using "
+"one of the supported types (external, Android, iOS), use this"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:68
+msgid "To post a comment"
+msgstr ""
+
+#: options/options-layouts/html-social.php:1271
+msgid ""
+"To start using Baidu Login Button you should get Client Id and Client Secret."
+" Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:447
+msgid ""
+"To start using Disqus Login Button you should get Public Key and Secret Key. "
+"Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:139
+msgid ""
+"To start using Facebook Login and Share Buttons you should get Facebook "
+"Application Key and Secret for your website. Please follow to this"
+msgstr ""
+
+#: options/options-layouts/html-social.php:331
+msgid ""
+"To start using Google Login Button you should get Client ID and  Client "
+"Secret for your website. Please follow to this"
+msgstr ""
+
+#: options/options-layouts/html-social.php:580
+msgid ""
+"To start using Instagram Login Button you should get Client ID and Client "
+"Secret. Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:646
+msgid ""
+"To start using Linkedin Login Button you should get Client ID and Client "
+"Secret. Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:909
+msgid ""
+"To start using Mail.ru Login Button you should get Client ID and Client "
+"Secret. Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:398
+msgid ""
+"To start using Telegram Login Button you should get Telegram API Token for "
+"your website. Please follow to this"
+msgstr ""
+
+#: options/options-layouts/html-social.php:1206
+msgid ""
+"To start using Tencent QQ Login Button you should get AppID and AppKey. "
+"Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:824
+msgid ""
+"To start using VK Login Button you should get Application ID and Secure Key. "
+"Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:1076
+msgid ""
+"To start using WeChat Login Button you should get AppID and Secret. Please "
+"follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:1141
+msgid ""
+"To start using Weibo Login Button you should get App Key and App Secret. "
+"Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:513
+msgid ""
+"To start using Wordpress.com Login Button you should get Client ID and "
+"Client Secret. Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:245
+msgid ""
+"To start using X Login Button you should get Consumer Key and Secret for "
+"your website. Please follow to this"
+msgstr ""
+
+#: options/options-layouts/html-social.php:759
+msgid ""
+"To start using Yandex Login Button you should get Client ID and Client "
+"Secret. Please follow to this "
+msgstr ""
+
+#: options/options-layouts/html-social.php:26
+msgid ""
+"To use social login, you must enable the 'Anyone can register' option. "
+"Please navigate to Settings -> General in your dashboard. Scroll down until "
+"you see the option that reads Membership. Tick the Anyone can register box."
+msgstr ""
+
+#: options/html-dashboard.php:226
+msgid "Today"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:201
+msgid ""
+"Total control over comment subscriptions. Full list, monitor, manage, filter,"
+" unsubscribe, confirm..."
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:213
+msgid "total count"
+msgstr ""
+
+#: options/html-dashboard.php:305
+msgid "Translation"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:246 forms/wpdFormAttr/Row.php:27
+msgid "Two column"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:193
+msgid "Unable to send an email"
+msgstr ""
+
+#: options/options-layouts/html-form.php:114
+msgid "Underline"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperEmail.php:786
+msgid "Unfollow"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:17
+msgid "Unfollow this user"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:42
+msgid "Unlimit"
+msgstr ""
+
+#: options/options-layouts/html-form.php:129
+msgid "Unordered List"
+msgstr ""
+
+#: options/options-layouts/html-thread_styles.php:174
+msgid "Unread comments background"
+msgstr ""
+
+#: options/options-layouts/html-content.php:220
+msgid "Unselect All"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:147
+msgid "Unstick"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:185
+msgid "Unsubscribe"
+msgstr ""
+
+#: options/html-options.php:368
+msgid ""
+"Use FTP client or hosting service cPanel > File Manager tool. WordPress "
+"theme folders are located in /wp-content/themes/ directory. The active theme "
+"folder can be detected by name."
+msgstr ""
+
+#: options/html-options.php:423
+msgid ""
+"Use the \"Deactivate\" button located next to the \"Learn More\" button. "
+"Just click on this button and Jetpack Comments will be deactivated. Once "
+"it's disabled, please delete all caches."
+msgstr ""
+
+#: themes/default/demo.php:12
+msgid "User"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:392
+msgid "User and Comment Mentioning"
+msgstr ""
+
+#: options/html-dashboard.php:194
+msgid "User Commenters"
+msgstr ""
+
+#: options/options-layouts/html-labels.php:12
+#, php-format
+msgid ""
+"User Labels are small rectangles with specific background colors indicating "
+"comment author role, such as Guest, Member, Author, Admin, etc... These "
+"labels can be enabled and disabled for certain user role. Also you can "
+"change label colors using according options below.<br> Besides labels you "
+"can enable User Reputation, Badges and Ranks based on user activity, using "
+"%s addon. This addon integrates wpDiscuz comment system with an adaptive "
+"user points management plugin %s."
+msgstr ""
+
+#: themes/default/demo.php:18
+msgid "User Name"
+msgstr ""
+
+#: options/html-phrases.php:29
+msgid "User Settings"
+msgstr ""
+
+#: options/phrases-layouts/phrases-user-settings.php:7
+msgid "User Settings Phrases"
+msgstr ""
+
+#: options/tools-layouts/tool-options.php:14
+msgid ""
+"Using this tool you can backup wpDiscuz options or migrate them from one "
+"WordPress to another."
+msgstr ""
+
+#: options/tools-layouts/tool-phrases.php:15
+msgid ""
+"Using this tool you can backup wpDiscuz phrases or migrate them from one "
+"WordPress to another."
+msgstr ""
+
+#: options/tools-layouts/tool-database.php:16
+msgid "Using this tool you can fix database tables."
+msgstr ""
+
+#: options/tools-layouts/tool-ratings.php:17
+msgid "Using this tool you can rebuild ratings."
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:33
+msgid "Using this tool you can regenerate closed comments."
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:56
+msgid "Using this tool you can regenerate comment vote data."
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:80
+msgid "Using this tool you can regenerate comment vote metas."
+msgstr ""
+
+#: options/tools-layouts/tool-regenerate.php:102
+msgid "Using this tool you can synchronize comment author data."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:393
+msgid ""
+"Using wpDiscuz User &amp; Comment Mentioning addon you can allow commenters "
+"mention comments and users in comment text using #comment-id and @username "
+"tags."
+msgstr ""
+
+#: options/options-layouts/html-social.php:142
+msgid "Valid OAuth Redirect URI"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/NumberField.php:183
+msgid "value can not be less than"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/NumberField.php:186
+msgid "value can not be more than"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/CheckboxField.php:35
+#: forms/wpdFormAttr/Field/SelectField.php:37
+#: forms/wpdFormAttr/Field/RadioField.php:37
+msgid "Values"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:179
+msgid "View all comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:251
+msgid "View Comments"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:61
+msgid "View Replies"
+msgstr ""
+
+#: options/html-addons.php:103
+msgid "View wpDiscuz Addons Bundle"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:104
+msgid "vote"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:84
+msgid "Vote Counted"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:101
+msgid "Vote Down"
+msgstr ""
+
+#: options/phrases-layouts/phrases-comment.php:96
+msgid "Vote Up"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:109
+msgid "votes"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:39
+msgid "Voting Error"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:69
+msgid "We are sorry, following failed. Please try again later."
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:62
+msgid "We are sorry, following this user is impossible"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:120
+msgid "We are sorry, you are not allowed to comment more than %d time(s)"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:129
+msgid ""
+"We are sorry, you are not allowed to create a new comment thread more than "
+"%d time(s)"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:138
+msgid "We are sorry, you are not allowed to reply more than %d time(s)"
+msgstr ""
+
+#: options/html-dashboard.php:362
+msgid ""
+"We love your reviews. This is the best way to say thank you to developers "
+"and support team."
+msgstr ""
+
+#: options/html-dashboard.php:349
+msgid ""
+"We'd really appreciate if you could help translating wpDiscuz to your "
+"language."
+msgstr ""
+
+#: forms/wpdFormAttr/Field/DefaultField/Website.php:108
+msgid "Website"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:472
+msgid "WebSite URL"
+msgstr ""
+
+#: options/html-dashboard.php:12
+msgid "Welcome to wpDiscuz 7"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:30
+msgid "What kind of problems do you have?"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:104
+msgid "What part of design you don't like or want to change?"
+msgstr ""
+
+#: utils/deactivation-reason-modal.php:58
+#: utils/deactivation-reason-modal.php:81
+msgid "What type of features you want to be in the plugin?"
+msgstr ""
+
+#: options/html-dashboard.php:30
+msgid "What's New"
+msgstr ""
+
+#: options/options-layouts/html-content.php:287
+msgid "Width (px)"
+msgstr ""
+
+#: options/options-layouts/html-moderation.php:12
+#, php-format
+msgid ""
+"WordPress has already all necessary tools to moderate commends. You can "
+"approve, unapprove, mark as spam, delete and do other things with comments "
+"in WordPress Dashboard > Comments admin page. <br><br>On front-end you can "
+"only edit, close and stick comments. In case you want to have all moderation "
+"options on front-end, we recommend checkout %s addon. Besides the comment "
+"editing, closing and sticking options, here you can limit users commenting "
+"activity. You can set max number of comments per user per post or sitewide, "
+"allow them only comment or only reply."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:97
+msgid "Would love your thoughts, please comment"
+msgstr ""
+
+#. Name of the plugin
+#: options/html-options.php:21
+msgid "wpDiscuz"
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:14
+msgid ""
+"wpDiscuz 7 comes with three modern and totally different comment thread "
+"layouts. They are called Layout #1, Layout #2 and Layout #3."
+msgstr ""
+
+#: options/html-dashboard.php:16
+msgid "wpDiscuz 7 is a revolution in WordPress commenting experience."
+msgstr ""
+
+#: options/html-addons.php:22
+msgid "wpDiscuz Add-ons"
+msgstr ""
+
+#: options/html-addons.php:13 options/html-dashboard.php:333
+#: options/html-dashboard.php:336
+msgid "wpDiscuz Addons"
+msgstr ""
+
+#: options/html-dashboard.php:324
+msgid "wpDiscuz Addons Support"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:399
+msgid ""
+"wpDiscuz Advanced Likers addon displays likers and voters of each comment. "
+"Adds user reputation and badges based on received likes."
+msgstr ""
+
+#: options/options-layouts/html-subscription.php:12
+#, php-format
+msgid ""
+"wpDiscuz allows users to get all kind of news from your website comment "
+"system, such as new comments, new replies, double opt-in subscription, user "
+"mentioning, user following and new comments by followed users. You can "
+"manage all those options here. All those options are based on email "
+"notifications. You can manage email templates in wpDiscuz > Phrases > Email "
+"Tab. <br>In wpDiscuz > Dashboard page, you can find a quick overview of user "
+"subscriptions. For an advanced subscriptions management tool, please "
+"checkout %s addon."
+msgstr ""
+
+#: options/options-layouts/html-form.php:12
+#, php-format
+msgid ""
+"wpDiscuz allows you to customize comment form layout and fields. You can "
+"create as much comment forms as you want and attach those to certain post "
+"type or page. Please navigate to %s page to manage comment form specific "
+"settings."
+msgstr ""
+
+#: options/options-layouts/html-social.php:12
+msgid ""
+"wpDiscuz comes with built-in social login and share buttons. It includes "
+"Facebook, X, Google, Disqus, WordPress.com, VK and OK Social Networks. Here "
+"you can configure App IDs and Keys to enable those. Once IDs and Keys are "
+"configured you'll see social login buttons on top of the main comment form. "
+"Social Login buttons are only available for guests, so make sure you're "
+"logged-out before checking those."
+msgstr ""
+
+#: options/html-dashboard.php:118
+msgid ""
+"wpDiscuz comes with built-in social login and share buttons. It includes "
+"Facebook, X, Google, Disqus, WordPress.org, VK and OK Social Networks. You "
+"can enable those by managing API Keys in wpDiscuz > Settings > Social Login "
+"and Share options."
+msgstr ""
+
+#: options/html-dashboard.php:78
+msgid ""
+"wpDiscuz comment system design is totally changed. It comes with three nice "
+"layouts. You can even choose different layout for different pages. Three "
+"attractive, modern and clean layouts are ready to use. You can choose your "
+"proffered layout in wpDiscuz > Forms > Edit Comment Forms screen. Once the "
+"layout is changed, don't forget to delete all caches. Comment layouts are "
+"called simply &laquo;Layout #1&raquo;, &laquo;Layout #2&raquo;, &laquo;"
+"Layout #3&raquo;."
+msgstr ""
+
+#: options/html-dashboard.php:318
+msgid "wpDiscuz Demo"
+msgstr ""
+
+#: forms/wpdFormAttr/Tools/PersonalDataExporter.php:36
+msgid "wpDiscuz Fields Data"
+msgstr ""
+
+#: options/html-phrases.php:11
+msgid "wpDiscuz Front-end Phrases"
+msgstr ""
+
+#: utils/class.WpdiscuzHelperUpload.php:914
+msgid "wpDiscuz Media Items"
+msgstr ""
+
+#: options/html-dashboard.php:327
+msgid "wpDiscuz Plugin Page"
+msgstr ""
+
+#: options/html-dashboard.php:321
+msgid "wpDiscuz Support"
+msgstr ""
+
+#: options/html-tools.php:22
+msgid "wpDiscuz Tools"
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:422
+msgid "wpDiscuz Widgets"
+msgstr ""
+
+#: options/options-layouts/html-social.php:248
+msgid "X Callback URL"
+msgstr ""
+
+#: options/phrases-layouts/phrases-datetime.php:11
+msgid "Year"
+msgstr ""
+
+msgid "year"
+msgid_plural "years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: options/phrases-layouts/phrases-datetime.php:17
+msgid "Years (Plural Form)"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:44
+#: options/phrases-layouts/phrases-error.php:45
+msgid "You are banned"
+msgstr ""
+
+msgid "You are logged in as"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:58
+msgid "You are not allowed to vote for this comment (Voting from same IP)"
+msgstr ""
+
+#: options/options-layouts/html-inline.php:13
+msgid ""
+"You can add Inline Feedback button in post content using &laquo;"
+"Comment&raquo; button on post editor toolbar."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:381
+msgid ""
+"You can add more emotions to your comments using wpDiscuz Emoticons addon."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:375
+msgid ""
+"You can create custom comment forms with wpDiscuz. wpDiscuz 4 comes with "
+"custom comment forms and fields. You can create custom comment forms for "
+"each post type, each form can beceated with different form fields, for "
+"eaxample: text, dropdown, rating, checkboxes, etc..."
+msgstr ""
+
+#: options/options-layouts/html-live.php:14
+msgid ""
+"You can enabled comments live update without the Bubble too. There is a "
+"separate live update option to keep comment list real-time updating."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:417
+msgid ""
+"You can let website visitor search in comments. It's always more attractive "
+"to find a comment about something that interest you. Using wpDiscuz Comment "
+"Search addon you'll get a nice, AJAX powered front-end comment search form "
+"above comment list."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:435
+msgid ""
+"You can let website visitors attach images and files to comments and embed "
+"video/audio content using wpDiscuz Media Uploader addon."
+msgstr ""
+
+#: options/class.WpdiscuzAddons.php:429
+msgid ""
+"You can moderate comments on front-end using all in one powerful yet simple "
+"wpDiscuz Frontend Moderation addon."
+msgstr ""
+
+#: forms/wpDiscuzForm.php:251
+msgid "You can not delete default field."
+msgstr ""
+
+#: options/options-layouts/html-thread_layouts.php:47
+#, php-format
+msgid ""
+"You can select different comment thread layout for different comment forms "
+"in %s"
+msgstr ""
+
+#: forms/wpdFormAttr/Field/AgreementCheckbox.php:31
+msgid ""
+"You can use HTML tags to add links to website Terms and Privacy Policy pages."
+" For example: "
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:33
+msgid "You can vote only 1 time"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:221
+msgid "You cancel all your follows successfully"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:214
+msgid "You cancel all your subscriptions successfully"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:284
+msgid "You cannot rate again"
+msgstr ""
+
+#: options/phrases-layouts/phrases-error.php:51
+msgid "You Cannot Vote On Your Comment"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:131
+msgid "You did not create any forms yet"
+msgstr ""
+
+#: options/options-layouts/html-rating.php:12
+msgid ""
+"You have two ways to add Post Rating for your blog posts and articles. The "
+"first, comment independent type is enabled by default and appears on top of "
+"comment section. It allows people rate your articles without leaving "
+"comments. "
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:56
+msgid "You must be"
+msgstr ""
+
+#: forms/wpDiscuzForm.php:252
+msgid "You really want to delete this item ?"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:24
+msgid "You started following this comment author"
+msgstr ""
+
+#: options/phrases-layouts/phrases-follow.php:31
+msgid "You stopped following this comment author"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:291
+msgid "You're not allowed to rate here"
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:12
+msgid "You're subscribed to"
+msgstr ""
+
+msgid "You've already voted for this comment"
+msgstr ""
+
+#: options/phrases-layouts/phrases-email.php:205
+msgid "You've successfully confirmed your subscription."
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:18
+msgid "You've successfully subscribed."
+msgstr ""
+
+#: options/phrases-layouts/phrases-notification.php:26
+msgid "You've successfully unsubscribed."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:147
+msgid "Your comment here..."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:206
+msgid "Your comments have been deleted from database"
+msgstr ""
+
+#: options/html-options.php:362
+msgid ""
+"Your customized wpDiscuz template files are no longer compatible with "
+"wpDiscuz 7.  This is a doable major version update (from 5.x to 7.x) with "
+"totally redesigned comment system and template files. You can do the same "
+"customization on the new wpDiscuz 7 template files with the same upgrade-"
+"safe way in case the new comment layouts don't fit your needs. Please find "
+"those below."
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:165
+msgid "Your Email"
+msgstr ""
+
+#: options/phrases-layouts/phrases-general.php:160
+msgid "Your Name*"
+msgstr ""
